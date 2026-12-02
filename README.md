@@ -40,7 +40,7 @@ Stuck on something, want a feature, or found a bug in one of my things? **Open a
 If one of my projects saved you time (or made you smile), you can buy me a coffee on Tipply. Coffee and cat food, in that order. 🐾
 
 <p align="center">
-  <a href="https://tipply.pl/u/YOUR_NICK"><b>☕ Buy me a coffee</b></a>
+  <a href=https://buymeacoffee.com/piotrzurynski><b>☕ Buy me a coffee</b></a>
 </p>
 
 <p align="center"><sub>Probably not slop. Works on my machine. 🛠️</sub></p>
