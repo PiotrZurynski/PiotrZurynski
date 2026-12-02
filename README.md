@@ -12,7 +12,7 @@
 
 ### 📋 Status report
 
-| | |
+| Stat | Value |
 |---|---|
 | 🎓 **Occupation** | IT student |
 | 🐈 **Team** | One cat. Supervises all commits, reviews nothing |
@@ -23,7 +23,7 @@
 
 ### 🔨 On the bench
 
-**[Deck](https://github.com/OWNER/deck)** — turns a phone or tablet into a control panel and a webcam for a Windows PC.
+**[Deck](https://github.com/PiotrZurynski/deck)** — turns a phone or tablet into a control panel and a webcam for a Windows PC.
 Media keys, per-app volume, live stats, a virtual camera. Started as "wouldn't it be cool if…", ended with a custom installer. 🤷
 
 Next up: more small tools. Probably also things I did not plan to build.
