@@ -5,7 +5,6 @@
 <p align="center">
   <b><i>IT student</i> building apps for personal use.</b><br>
   They solve my problems first. If they solve yours too, great. 🎉<br>
-  <sub>Warranty: none. Quality: <i>probably not slop</i>. Status: <i>works on my machine and my friend's</i>.</sub>
 </p>
 
 ---
